@@ -1,0 +1,54 @@
+/* HERO SECTION */
+.hero {
+  height: 450px;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1503264116251-35a269479413") 
+    center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-content span {
+  color: #4da3ff;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin: 10px 0 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: #1e88e5;
+  padding: 14px 26px;
+  color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: white;
+  color: #1e88e5;
+  padding: 14px 26px;
+  font-size: 18px;
+  border-radius: 10px;
+  text-decoration: none;
+}
